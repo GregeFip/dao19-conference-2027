@@ -1,2 +1,7 @@
-# dao19-conference-2027-published
-Static publication repository for the DAO 19 conference website
+# 第十九届国际道学研讨会
+
+[访问会议网站](https://gregefip.github.io/dao19-conference-2027/)
+
+本仓库仅保存公开网站运行所需的静态文件，包括网页、浏览器脚本、样式、图片及会议公告下载。
+
+完整源代码、后台归档、部署配置和原始开发历史保存在独立的私有仓库中。
