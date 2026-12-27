@@ -1,2 +1,2 @@
 :HL["/dao19-conference-2027/_next/static/css/d45ded38598c0ab1.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"9TcE71HyjXQw9zLMQ4FWl"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"z22gBfWel8z2fXnE3ssdi"}
